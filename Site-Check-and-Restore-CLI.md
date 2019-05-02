@@ -30,7 +30,7 @@ A flag `log` can be passed to enable logging (to a file "bgbkup-cli.log" in the 
 
 Uses log level constants in PHP core:
 | Level | Integer | Description |
-| :-- | --- | :-- |
+| :--- | --- | :--- |
 | LOG_EMERG | 0 | System is unusable.| 
 | LOG_ALERT | 1 | Action must be taken immediately. |
 | LOG_CRIT | 2 | Critical conditions. |
