@@ -1,24 +1,27 @@
 As of BoldGrid Backup 1.9.0, a restoration script is included so that backups can be restored outside of WordPress. For example, if WordPress has crashed, the standard restoration script will not work as it relies on WordPress. The new restoration script allows backups to be restored in the event WordPress itself has been corrupted.
 
 
-# Example commands:
+# Example commands
 
 
-**Help**
+## Help
+Displays help/usage for the utility.
 ```
 [user@host wp-content/boldgrid-backup]$ php cron/bgbkup-cli.php help
 Usage: php bgbkup-cli.php <check|restore> [log] [notify] [email=<email_address>] [method=<ajax|cli|pclzip|ziparchive>] [zip=<path/to/backup.zip>] [log_level=<(LOG_EMERG|LOG_ALERT|LOG_CRIT|LOG_ERR|LOG_WARNING|LOG_NOTICE|LOG_INFO|LOG_DEBUG)|(0-7)>]
 ```
 
 
-**Check**
+## Check
+Performs a Site Check and reports status.
 ```
 [user@host wp-content/boldgrid-backup]$ php cron/bgbkup-cli.php check
 Info: No action taken.
 ```
 
 
-**Logging** (as of 1.10.0)
+## Logging
+(as of 1.10.0)
 
 A flag `log` can be passed to enable logging (to a file "bgbkup-cli.log" in the same directory as the utility).  The default log level is "LOG_NOTICE".
 ```
@@ -26,7 +29,10 @@ A flag `log` can be passed to enable logging (to a file "bgbkup-cli.log" in the 
 ```
 
 
-**Log Levels** (as of 1.10.0)
+## Log Levels
+(as of 1.10.0)
+
+The log level default is "LOG_NOTICE", and can be set per-use by including a `log_level` argument in the command.
 
 Uses log level constants in PHP core:
 
@@ -43,12 +49,6 @@ Uses log level constants in PHP core:
 
 ```
 [user@host wp-content/boldgrid-backup]$ php cron/bgbkup-cli.php check log log_level=LOG_DEBUG
-```
-
-
-**Check and Log** (as of 1.10.0)
-```
-[user@host wp-content/boldgrid-backup]$ php cron/bgbkup-cli.php check log log_level=LOG_DEBUG
 Info: No action taken.
 ```
 ```
@@ -60,7 +60,8 @@ Info: No action taken.
 ```
 
 
-**Email Notification** (as of 1.10.0)
+## Email Notification
+(as of 1.10.0)
 
 A flag `notify` can be passed to enable email notification when the is a failed Site Check.  An email message is sent to the configured notification email address (from the BoldGrid Backup Settings), or a specified email address via command argument.
 ```
@@ -71,7 +72,8 @@ A flag `notify` can be passed to enable email notification when the is a failed 
 ```
 
 
-**Auto Recovery** (as of 1.10.0)
+## Auto Recovery
+(as of 1.10.0)
 
 A command argument `auto_recovery` can be passed set to either 0 or 1, which will trigger an automatic restoration from the last full backup archive if a Site Check has failed.
 ```
@@ -79,7 +81,8 @@ A command argument `auto_recovery` can be passed set to either 0 or 1, which wil
 ```
 
 
-**Restore using the last full backup made.**
+## Restore
+Force a site restoration using the last full backup made.
 ```
 [user@host wp-content/boldgrid-backup]$ php cron/bgbkup-cli.php restore
 
@@ -93,11 +96,12 @@ Success.
 ```
 
 
-**Restore using a specific zip file.**
+## Restore (using a specific zip file)
+Force a site restoration using a specific ZIP file.
 ```
-[user@host wp-content/boldgrid-backup]$ php cron/bgbkup-cli.php restore zip=~/boldgrid_backup/backup.zip
+[user@host wp-content/boldgrid-backup]$ php cron/bgbkup-cli.php restore zip=/home/user/boldgrid_backup/backup.zip
 Starting restoration process...
-Attempting to restore "https://domain.com" from backup archive file "/home/tria42w1w496/boldgrid_backup/backup.zip"...
+Attempting to restore "https://domain.com" from backup archive file "/home/user/boldgrid_backup/backup.zip"...
 Cannot reach the site URL; using standalone restoration process...
 Attempting file restoration using PHP ZipArchive...
 Success.
