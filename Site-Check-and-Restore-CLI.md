@@ -26,11 +26,17 @@ A flag `log` can be passed to enable logging (to a file "bgbkup-cli.log" in the 
 ```
 
 
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
+
 **Log Levels** (as of 1.10.0)
 
 Uses log level constants in PHP core:
 | Level | Integer | Description |
-| :--- | --- | :--- |
+| :--- | :---: | :--- |
 | LOG_EMERG | 0 | System is unusable.| 
 | LOG_ALERT | 1 | Action must be taken immediately. |
 | LOG_CRIT | 2 | Critical conditions. |
