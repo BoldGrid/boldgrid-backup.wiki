@@ -63,7 +63,7 @@ Info: No action taken.
 ## Email Notification
 (as of 1.10.0)
 
-A flag `notify` can be passed to enable email notification when the is a failed Site Check.  An email message is sent to the configured notification email address (from the BoldGrid Backup Settings), or a specified email address via command argument.
+An argument flag `notify` can be passed to enable email notification when the is a failed Site Check.  An email message is sent to the configured notification email address (from the BoldGrid Backup Settings), or a specified email address via command argument.
 ```
 [user@host wp-content/boldgrid-backup]$ php cron/bgbkup-cli.php check log notify
 ```
