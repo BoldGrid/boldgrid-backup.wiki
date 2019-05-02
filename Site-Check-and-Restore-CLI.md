@@ -26,15 +26,10 @@ A flag `log` can be passed to enable logging (to a file "bgbkup-cli.log" in the 
 ```
 
 
-| Command | Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
-
-
 **Log Levels** (as of 1.10.0)
 
 Uses log level constants in PHP core:
+
 | Level | Integer | Description |
 | :--- | :---: | :--- |
 | LOG_EMERG | 0 | System is unusable.| 
@@ -45,6 +40,7 @@ Uses log level constants in PHP core:
 | LOG_NOTICE | 5 | Normal, but significant, condition. |
 | LOG_INFO | 6 | Informational message. |
 | LOG_DEBUG | 7 | Debug-level message. |
+
 ```
 [user@host wp-content/boldgrid-backup]$ php cron/bgbkup-cli.php check log log_level=LOG_DEBUG
 ```
