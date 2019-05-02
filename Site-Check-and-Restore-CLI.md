@@ -18,7 +18,7 @@ Info: No action taken.
 ```
 
 
-**Logging**
+**Logging** (as of 1.10.0)
 
 A flag `log` can be passed to enable logging (to a file "bgbkup-cli.log" in the same directory as the utility).  The default log level is "LOG_NOTICE".
 ```
@@ -26,7 +26,7 @@ A flag `log` can be passed to enable logging (to a file "bgbkup-cli.log" in the 
 ```
 
 
-**Log Levels**
+**Log Levels** (as of 1.10.0)
 
 Uses log level constants in PHP core:
 | Level | Integer | Description |
@@ -44,7 +44,7 @@ Uses log level constants in PHP core:
 ```
 
 
-**Check and Log**
+**Check and Log** (as of 1.10.0)
 ```
 [user@host wp-content/boldgrid-backup]$ php cron/bgbkup-cli.php check log log_level=LOG_DEBUG
 Info: No action taken.
@@ -58,7 +58,7 @@ Info: No action taken.
 ```
 
 
-**Email Notification**
+**Email Notification** (as of 1.10.0)
 
 A flag `notify` can be passed to enable email notification when the is a failed Site Check.  An email message is sent to the configured notification email address (from the BoldGrid Backup Settings), or a specified email address via command argument.
 ```
@@ -69,7 +69,7 @@ A flag `notify` can be passed to enable email notification when the is a failed 
 ```
 
 
-**Auto Recovery**
+**Auto Recovery** (as of 1.10.0)
 
 A command argument `auto_recovery` can be passed set to either 0 or 1, which will trigger an automatic restoration from the last full backup archive if a Site Check has failed.
 ```
