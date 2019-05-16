@@ -32,9 +32,11 @@ A flag `log` can be passed to enable logging (to a file "bgbkup-cli.log" in the 
 ## Log Levels
 (as of 1.10.0)
 
+Defines the level of logging in the utility, written to the "bgbkup-cli.log" log file.  It does not specify what level of errors/warnings raise when checking the site.
+
 The log level default is "LOG_NOTICE", and can be set per-use by including a `log_level` argument in the command.
 
-Uses log level constants in PHP core:
+This argument uses log level constants in PHP core:
 
 | Level | Integer | Description |
 | :--- | :---: | :--- |
@@ -52,7 +54,7 @@ Uses log level constants in PHP core:
 Info: No action taken.
 ```
 ```
-[user@host wp-content/boldgrid-backup]$ cat cron/bgbkup-cli.log
+[user@host wp-content/boldgrid-backup]$ cat cli/bgbkup-cli.log
 2019-05-02 09:49:05 [INFO] Operational mode set to "check".
 2019-05-02 09:49:05 [INFO] Chosen restoration method: "ziparchive".
 2019-05-02 09:49:05 [DEBUG] Gathered information.
