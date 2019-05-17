@@ -1,6 +1,6 @@
 BoldGrid Backup includes several tools available to you from the command line. These include:
-* [Restore Backups](#restore-backups)
 * [Site Check](#site-check)
+* [Restore Backups](#restore-backups)
 
 # Help
 
