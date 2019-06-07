@@ -42,11 +42,11 @@ Info: No action taken.
 ```
 **More Help**
 
-[What to do when BoldGrid Backup Site Check fails](https://www.boldgrid.com/support/boldgrid-backup/what-to-do-when-boldgrid-backup-site-check-fails/)
+[What to do when BoldGrid Backup Site Check fails :link:](https://www.boldgrid.com/support/boldgrid-backup/what-to-do-when-boldgrid-backup-site-check-fails/)
 
-[Using BoldGrid Backup Command Line Utilities](https://www.boldgrid.com/support/boldgrid-backup/using-boldgrid-backup-command-line-utilities/)
+[Using BoldGrid Backup Command Line Utilities :link:](https://www.boldgrid.com/support/boldgrid-backup/using-boldgrid-backup-command-line-utilities/)
 
-[Checking Your WordPress Core Files with WP-CLI](https://www.boldgrid.com/support/advanced-tutorials/checking-your-wordpress-core-files-with-wp-cli/)
+[Checking Your WordPress Core Files with WP-CLI :link:](https://www.boldgrid.com/support/advanced-tutorials/checking-your-wordpress-core-files-with-wp-cli/)
 
 ## Logging
 
