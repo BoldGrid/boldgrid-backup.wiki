@@ -23,7 +23,7 @@ Site Check is a feature that detects errors when WordPress runs. It can log the 
 BoldGrid Backup's Site Check was actually developed during the same time that WordPress Core was developing their own _Site Health_ feature. BoldGrid Backup's Site Check has a few advantages over the similar WordPress Core feature.
 1. It runs "outside" of WordPress. WordPress' _Site Health_ cannot catch all fatal errors, however, BoldGrid Backup's _Site Check_ can.
 1. It can keep a running log of errors, so you have a historical record.
-1. It gives _Site Health_ functionality for those users not ready to upgrade to WordPress 5.2
+1. It gives _Site Health_ functionality for those who have not yet upgraded to WordPress 5.2
 1. It includes recovery options. While WordPress' _Site Health_ alerts you of errors, BoldGrid Backup's _Site Check_ functionality can auto restore your website.
 
 **Usage**
