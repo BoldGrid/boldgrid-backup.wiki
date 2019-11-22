@@ -4,7 +4,7 @@ Taken from WordPress' [Configuring Automatic Background Updates](https://codex.w
 
 > By default, automatic background updates only happen for plugins and themes in special cases, as determined by the WordPress.org API response, which is controlled by the WordPress security team for patching critical vulnerabilities. To enable or disable updates in all cases, you can leverage the auto_update_$type filter, where $type would be replaced with "plugin" or "theme".
 
-When these features are enabled, BoldGrid Backup will add *auto_update_plugin* and *auto_update_theme* filters so that *any plugin that has an update available* will update.
+When these features are enabled, Total Upkeep will add *auto_update_plugin* and *auto_update_theme* filters so that *any plugin that has an update available* will update.
 
 # Auto Backup Before Updates
 
@@ -12,10 +12,10 @@ Before WordPress does any auto updates, it fires the [pre_auto_update](https://d
 
 # Auto Rollback
 
-*Auto Rollback* is the feature within the BoldGrid Backup plugin that recommends making updates before performing any updates. If you disable this feature, then BoldGrid Backup will not recommend updates.
+*Auto Rollback* is the feature within the Total Upkeep plugin that recommends making updates before performing any updates. If you disable this feature, then Total Upkeep will not recommend updates.
 
 Example notice:
-> BoldGrid Backup - Update Protection
+> Total Upkeep - Update Protection
 >
 > On this page you are able to update WordPress, Plugins, and Themes. It is recommended to backup your site before performing updates. If you perform a backup here, before performing updates, then an automatic rollback is possible.
 >
