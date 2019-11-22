@@ -1,4 +1,4 @@
-BoldGrid Backup includes several tools available to you from the command line. These include:
+Total Upkeep includes several tools available to you from the command line. These include:
 * [Site Check](#site-check)
 * [Restore Backups](#restore-backups)
 
@@ -20,15 +20,15 @@ Site Check is a feature that detects errors when WordPress runs. It can log the 
 
 **Site Check vs. Site Health**
 
-BoldGrid Backup's Site Check was actually developed during the same time that WordPress Core was developing their own _Site Health_ feature. BoldGrid Backup's Site Check has a few advantages over the similar WordPress Core feature.
-1. It runs "outside" of WordPress. WordPress' _Site Health_ cannot catch all fatal errors, however, BoldGrid Backup's _Site Check_ can.
+Total Upkeep's Site Check was actually developed during the same time that WordPress Core was developing their own _Site Health_ feature. Total Upkeep's Site Check has a few advantages over the similar WordPress Core feature.
+1. It runs "outside" of WordPress. WordPress' _Site Health_ cannot catch all fatal errors, however, Total Upkeep's _Site Check_ can.
 1. It can keep a running log of errors, so you have a historical record.
 1. It gives _Site Health_ functionality for those who have not yet upgraded to WordPress 5.2
-1. It includes recovery options. While WordPress' _Site Health_ alerts you of errors, BoldGrid Backup's _Site Check_ functionality can auto restore your website.
+1. It includes recovery options. While WordPress' _Site Health_ alerts you of errors, Total Upkeep's _Site Check_ functionality can auto restore your website.
 
 **Usage**
 
-Site Check was designed to be configured within the BoldGrid Backup Settings page and then ran on an interval using cron. However, you can run Site Check manually from the command line.
+Site Check was designed to be configured within the Total Upkeep Settings page and then ran on an interval using cron. However, you can run Site Check manually from the command line.
 
 Site Check includes several options:
 * [Logging](#logging)
@@ -42,9 +42,9 @@ Info: No action taken.
 ```
 **More Help**
 
-[What to do when BoldGrid Backup Site Check fails :link:](https://www.boldgrid.com/support/boldgrid-backup/what-to-do-when-boldgrid-backup-site-check-fails/)
+[What to do when Total Upkeep Site Check fails :link:](https://www.boldgrid.com/support/boldgrid-backup/what-to-do-when-boldgrid-backup-site-check-fails/)
 
-[Using BoldGrid Backup Command Line Utilities :link:](https://www.boldgrid.com/support/boldgrid-backup/using-boldgrid-backup-command-line-utilities/)
+[Using Total Upkeep Command Line Utilities :link:](https://www.boldgrid.com/support/boldgrid-backup/using-boldgrid-backup-command-line-utilities/)
 
 [Checking Your WordPress Core Files with WP-CLI :link:](https://www.boldgrid.com/support/advanced-tutorials/checking-your-wordpress-core-files-with-wp-cli/)
 
@@ -114,7 +114,7 @@ A command argument `auto_recovery` can be passed set to either 0 or 1, which wil
 
 `@since 1.9.0`
 
-As of BoldGrid Backup 1.9.0, a restoration script is included so that backups can be restored outside of WordPress. For example, if WordPress has crashed, the standard restoration script will not work as it relies on WordPress. The new restoration script allows backups to be restored in the event WordPress itself has been corrupted.
+As of Total Upkeep 1.9.0, a restoration script is included so that backups can be restored outside of WordPress. For example, if WordPress has crashed, the standard restoration script will not work as it relies on WordPress. The new restoration script allows backups to be restored in the event WordPress itself has been corrupted.
 
 ## Restore using the last full backup
 
